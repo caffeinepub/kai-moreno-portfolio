@@ -7,6 +7,11 @@ export interface None {
     __kind__: "None";
 }
 export type Option<T> = Some<T> | None;
+export interface ArtworkFeedback {
+    name: string;
+    comment: string;
+    timestamp: Time;
+}
 export interface ContactMessage {
     subject: string;
     name: string;
@@ -17,5 +22,7 @@ export interface ContactMessage {
 export type Time = bigint;
 export interface backendInterface {
     getAllMessages(): Promise<Array<ContactMessage>>;
+    getArtworkFeedback(): Promise<Array<ArtworkFeedback>>;
+    submitArtworkFeedback(name: string, comment: string): Promise<void>;
     submitContactMessage(name: string, email: string, subject: string, message: string): Promise<void>;
 }

@@ -10,6 +10,11 @@ import type { ActorMethod } from '@icp-sdk/core/agent';
 import type { IDL } from '@icp-sdk/core/candid';
 import type { Principal } from '@icp-sdk/core/principal';
 
+export interface ArtworkFeedback {
+  'name' : string,
+  'comment' : string,
+  'timestamp' : Time,
+}
 export interface ContactMessage {
   'subject' : string,
   'name' : string,
@@ -20,6 +25,8 @@ export interface ContactMessage {
 export type Time = bigint;
 export interface _SERVICE {
   'getAllMessages' : ActorMethod<[], Array<ContactMessage>>,
+  'getArtworkFeedback' : ActorMethod<[], Array<ArtworkFeedback>>,
+  'submitArtworkFeedback' : ActorMethod<[string, string], undefined>,
   'submitContactMessage' : ActorMethod<
     [string, string, string, string],
     undefined

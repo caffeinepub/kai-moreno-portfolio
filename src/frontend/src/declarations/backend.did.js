@@ -16,9 +16,16 @@ export const ContactMessage = IDL.Record({
   'message' : IDL.Text,
   'timestamp' : Time,
 });
+export const ArtworkFeedback = IDL.Record({
+  'name' : IDL.Text,
+  'comment' : IDL.Text,
+  'timestamp' : Time,
+});
 
 export const idlService = IDL.Service({
   'getAllMessages' : IDL.Func([], [IDL.Vec(ContactMessage)], ['query']),
+  'getArtworkFeedback' : IDL.Func([], [IDL.Vec(ArtworkFeedback)], ['query']),
+  'submitArtworkFeedback' : IDL.Func([IDL.Text, IDL.Text], [], []),
   'submitContactMessage' : IDL.Func(
       [IDL.Text, IDL.Text, IDL.Text, IDL.Text],
       [],
@@ -37,9 +44,16 @@ export const idlFactory = ({ IDL }) => {
     'message' : IDL.Text,
     'timestamp' : Time,
   });
+  const ArtworkFeedback = IDL.Record({
+    'name' : IDL.Text,
+    'comment' : IDL.Text,
+    'timestamp' : Time,
+  });
   
   return IDL.Service({
     'getAllMessages' : IDL.Func([], [IDL.Vec(ContactMessage)], ['query']),
+    'getArtworkFeedback' : IDL.Func([], [IDL.Vec(ArtworkFeedback)], ['query']),
+    'submitArtworkFeedback' : IDL.Func([IDL.Text, IDL.Text], [], []),
     'submitContactMessage' : IDL.Func(
         [IDL.Text, IDL.Text, IDL.Text, IDL.Text],
         [],

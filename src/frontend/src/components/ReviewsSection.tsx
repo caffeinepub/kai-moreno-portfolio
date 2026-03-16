@@ -3,19 +3,19 @@ const reviews = [
     name: "Sarah Chen",
     company: "Founder, ARCA Coffee",
     photo: "/assets/generated/testimonial-1.dim_200x200.jpg",
-    text: "Kai completely transformed our brand. The packaging design is exquisite — customers constantly compliment it. It brought our artisan story to life better than we could have imagined.",
+    text: "GK completely transformed our brand. The packaging design is exquisite — customers constantly compliment it. It brought our artisan story to life better than we could have imagined.",
   },
   {
     name: "Marcus Webb",
     company: "Creative Director, VLTG",
     photo: "/assets/generated/testimonial-2.dim_200x200.jpg",
-    text: "Working with Kai is a genuinely rare experience. The VLTG identity exceeded every brief. It feels authentic, bold and exactly right for our audience.",
+    text: "Working with GK is a genuinely rare experience. The VLTG identity exceeded every brief. It feels authentic, bold and exactly right for our audience.",
   },
   {
     name: "Amara Osei",
     company: "Brand Manager, LUMÉ",
     photo: "/assets/generated/testimonial-3.dim_200x200.jpg",
-    text: "The campaign visuals were stunning. Our feed has never looked so cohesive. Kai has an instinct for beauty that's hard to find.",
+    text: "The campaign visuals were stunning. Our feed has never looked so cohesive. GK has an instinct for beauty that's hard to find.",
   },
 ];
 

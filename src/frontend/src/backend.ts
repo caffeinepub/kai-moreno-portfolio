@@ -89,6 +89,11 @@ export class ExternalBlob {
         return this;
     }
 }
+export interface ArtworkFeedback {
+    name: string;
+    comment: string;
+    timestamp: Time;
+}
 export interface ContactMessage {
     subject: string;
     name: string;
@@ -99,6 +104,8 @@ export interface ContactMessage {
 export type Time = bigint;
 export interface backendInterface {
     getAllMessages(): Promise<Array<ContactMessage>>;
+    getArtworkFeedback(): Promise<Array<ArtworkFeedback>>;
+    submitArtworkFeedback(name: string, comment: string): Promise<void>;
     submitContactMessage(name: string, email: string, subject: string, message: string): Promise<void>;
 }
 export class Backend implements backendInterface {
@@ -114,6 +121,34 @@ export class Backend implements backendInterface {
             }
         } else {
             const result = await this.actor.getAllMessages();
+            return result;
+        }
+    }
+    async getArtworkFeedback(): Promise<Array<ArtworkFeedback>> {
+        if (this.processError) {
+            try {
+                const result = await this.actor.getArtworkFeedback();
+                return result;
+            } catch (e) {
+                this.processError(e);
+                throw new Error("unreachable");
+            }
+        } else {
+            const result = await this.actor.getArtworkFeedback();
+            return result;
+        }
+    }
+    async submitArtworkFeedback(arg0: string, arg1: string): Promise<void> {
+        if (this.processError) {
+            try {
+                const result = await this.actor.submitArtworkFeedback(arg0, arg1);
+                return result;
+            } catch (e) {
+                this.processError(e);
+                throw new Error("unreachable");
+            }
+        } else {
+            const result = await this.actor.submitArtworkFeedback(arg0, arg1);
             return result;
         }
     }

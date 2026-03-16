@@ -35,7 +35,7 @@ export default function NavBar({ solid }: NavBarProps) {
           className="font-display font-black text-xl tracking-tight"
           style={{ color: "var(--km-amber)" }}
         >
-          KM
+          GK
         </a>
         <ul className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (

@@ -104,7 +104,7 @@ export default function ContactSection({ onSubmit }: ContactProps) {
 
             <div className="space-y-4 mb-10">
               <a
-                href="mailto:hello@kaimoreno.design"
+                href="mailto:hello@gopalkrishna.design"
                 className="flex items-center gap-3 font-body text-sm"
                 style={{ color: "var(--km-text-muted)" }}
               >
@@ -117,7 +117,7 @@ export default function ContactSection({ onSubmit }: ContactProps) {
                 >
                   &#x2709;
                 </span>
-                hello@kaimoreno.design
+                hello@gopalkrishna.design
               </a>
             </div>
 

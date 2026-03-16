@@ -29,10 +29,9 @@ export default function AboutSection() {
               }}
             >
               <p>
-                I'm Kai Moreno — a multi-disciplinary graphic designer based
-                between Berlin and Lisbon. For over six years I've been
-                translating ideas, instincts and culture into visual language
-                that moves people.
+                I'm Gopal Krishna — a multi-disciplinary graphic designer. I
+                translate ideas, instincts and culture into visual language that
+                moves people.
               </p>
               <p>
                 My practice lives at the intersection of brand identity,
@@ -48,30 +47,6 @@ export default function AboutSection() {
                 composition.
               </p>
             </div>
-
-            {/* Stats */}
-            <div className="reveal reveal-delay-3 mt-12 grid grid-cols-3 gap-8">
-              {[
-                { num: "6+", label: "Years" },
-                { num: "120+", label: "Projects" },
-                { num: "40+", label: "Clients" },
-              ].map((stat) => (
-                <div key={stat.label}>
-                  <p
-                    className="font-display font-black text-4xl md:text-5xl"
-                    style={{ color: "var(--km-amber)" }}
-                  >
-                    {stat.num}
-                  </p>
-                  <p
-                    className="font-body text-sm tracking-[0.15em] uppercase mt-1"
-                    style={{ color: "var(--km-text-muted)" }}
-                  >
-                    {stat.label}
-                  </p>
-                </div>
-              ))}
-            </div>
           </div>
 
           {/* Image collage */}
@@ -86,7 +61,7 @@ export default function AboutSection() {
             >
               <img
                 src="/assets/uploads/814C5A1B-A744-4FB1-A5CC-B8ACDCD2AA0B-1.jpeg"
-                alt="Kai Moreno"
+                alt="Gopal Krishna"
                 className="w-full h-full object-cover"
                 style={{ height: "380px" }}
               />

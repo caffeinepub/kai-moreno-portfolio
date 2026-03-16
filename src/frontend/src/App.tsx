@@ -2,13 +2,13 @@ import { Toaster } from "@/components/ui/sonner";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import AboutSection from "./components/AboutSection";
+import ArtworkFeedbackSection from "./components/ArtworkFeedbackSection";
 import ContactSection from "./components/ContactSection";
 import GallerySection from "./components/GallerySection";
 import HeroCanvas from "./components/HeroCanvas";
 import MockupsSection from "./components/MockupsSection";
 import NavBar from "./components/NavBar";
 import ProcessSection from "./components/ProcessSection";
-import ReviewsSection from "./components/ReviewsSection";
 import ServicesSection from "./components/ServicesSection";
 import SkillsSection from "./components/SkillsSection";
 import WorkSection from "./components/WorkSection";
@@ -96,7 +96,7 @@ export default function App() {
                 textShadow: "0 0 120px oklch(75% 0.18 60 / 0.15)",
               }}
             >
-              KAI
+              GOPAL
             </h1>
           </div>
           <div className="overflow-hidden mb-6">
@@ -109,7 +109,7 @@ export default function App() {
                 textShadow: "none",
               }}
             >
-              MORENO
+              KRISHNA
             </h1>
           </div>
           <p
@@ -159,7 +159,7 @@ export default function App() {
       <ServicesSection />
       <WorkSection />
       <MockupsSection />
-      <ReviewsSection />
+      <ArtworkFeedbackSection />
       <GallerySection />
       <ProcessSection />
       <SkillsSection />
@@ -174,7 +174,7 @@ export default function App() {
             className="font-body text-sm"
             style={{ color: "var(--km-text-muted)" }}
           >
-            &copy; {new Date().getFullYear()} Kai Moreno &mdash; Crafted with
+            &copy; {new Date().getFullYear()} Gopal Krishna &mdash; Crafted with
             intention
           </p>
           <p
